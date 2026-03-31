@@ -1,0 +1,4 @@
+interface:
+  display_name: "DoubanInfo API"
+  short_description: "Fetch movie metadata from DoubanInfo API."
+  default_prompt: "Use $doubaninfo-api to generate safe Python, PHP, or Node integrations for DoubanInfo."
